@@ -97,6 +97,8 @@
 .poster-image {
     width: clamp(200px, 20vw, 400px);
     box-shadow: 0 10px 12px rgba(0, 0, 0, 0.8);
+    border: 4px solid var(--hover-color);
+    margin: 10px;
 }
 
 .content-image {

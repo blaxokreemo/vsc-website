@@ -76,7 +76,7 @@
   </div>
 
   <!-- <div class="poster-box content-box"> -->
-    <img src="<?php echo get_theme_file_uri('/images/whims-poster.jpg') ?>" alt="poster for My Lady of Whims" class="poster-image">
+    <img src="<?php echo get_theme_file_uri('/images/wenceslas-poster.jpg') ?>" alt="poster for My Lady of Whims" class="poster-image">
   <!-- </div> -->
   
   <div class="video">
